@@ -1,0 +1,10 @@
+.DS_Store
+.env*
+.cloudflare/
+.craft/
+node_modules/
+PROJECT.md
+HANDOFF.md
+LEDGER.md
+cloudflare.config.ts
+public/film.mp4

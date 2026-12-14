@@ -1,0 +1,14 @@
+{
+  "name": "rat-jpg",
+  "version": "0.1.0",
+  "description": "A tiny invisible watermark that survives a cropped tail.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.2.0"},
+  "bin": {"rat-jpg": "rat.mjs"},
+  "scripts": {"test": "node --test"},
+  "repository": "https://github.com/deeflect/rat.jpg",
+  "homepage": "https://rat.deeflect.com",
+  "keywords": ["watermarking", "image-processing", "video", "ffmpeg", "privacy"]
+}

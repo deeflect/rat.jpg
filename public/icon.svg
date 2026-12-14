@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="940" viewBox="0 0 940 940" fill="#100f0d"><rect width="940" height="940" rx="200" fill="#fff7e8"/><g transform="translate(-27 64)">
+<g class="body"><path d="M158 365Q234 400 401 425C411 380 484 377 505 413Q538 369 594 400C573 212 818 152 879 329C909 414 860 474 802 500C889 544 966 635 961 722C955 825 810 829 667 824C527 820 440 813 420 659C401 528 228 471 158 365Z"/>
+<g class="ear"><path fill="#ff629d" d="M623 384C623 245 795 205 847 325C882 411 816 496 724 477C664 468 620 441 623 384Z"/></g>
+<circle class="nose" cx="160" cy="363" r="37"/>
+<g class="eyes" fill="#fff7e8"><path d="M407 416H501C514 473 383 486 407 416Z M509 416H603C616 473 483 486 509 416Z"/><g class="pupils" fill="#100f0d"><circle cx="490" cy="428" r="12"/><circle cx="591" cy="428" r="12"/></g></g>
+<g class="mouth" fill="#fff7e8"><rect x="406" y="512" width="90" height="8" rx="4"/><path d="M433 524h22v24h-22z"/></g></g></g></svg>

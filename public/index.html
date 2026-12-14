@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7e8">
+  <title>rat.jpg · The invisible watermark that snitches</title>
+  <meta name="description" content="Cut off the rat’s tail. Both halves still say Dee. Try an invisible watermark on your own image, right in your browser. Free and open source.">
+  <link rel="canonical" href="https://rat.deeflect.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="rat.jpg">
+  <meta property="og:title" content="Steal this rat">
+  <meta property="og:description" content="The invisible watermark that snitches. Even the tail knows who made it.">
+  <meta property="og:url" content="https://rat.deeflect.com/">
+  <meta property="og:image" content="https://rat.deeflect.com/og.jpg?v=1">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A suspicious black rat with a bright pink tail alongside the words Steal this rat.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Steal this rat">
+  <meta name="twitter:description" content="An invisible watermark for designers. Even the tail snitches.">
+  <meta name="twitter:image" content="https://rat.deeflect.com/og.jpg?v=1">
+  <meta name="twitter:image:alt" content="Steal this rat. The mascot eyes his pink tail.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <header>
+    <a class="word" href="./" aria-label="rat.jpg home">rat<span>.</span>jpg</a>
+    <nav>
+      <button id="watch"><svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 2L14 9L2 16Z"/></svg>Watch film</button>
+      <a href="https://github.com/deeflect/rat.jpg">GitHub <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a>
+    </nav>
+  </header>
+  <main>
+    <h1>Steal this rat</h1>
+    <p id="subtitle" role="status">The invisible watermark that snitches</p>
+    <div id="stage">
+      <img id="rat" src="rat.jpg" width="1536" height="1024" alt="Black rat watching his curly pink tail">
+      <div id="pieces" aria-hidden="true">
+        <img id="body" alt="">
+        <img id="tail" alt="">
+        <span id="bodyMark"></span><span id="tailMark"></span>
+      </div>
+      <button id="snip" aria-label="Cut off the tail" tabindex="-1">
+        <svg width="32" height="36" viewBox="0 0 32 36" aria-hidden="true"><circle cx="8" cy="7" r="5"/><circle cx="24" cy="7" r="5"/><path d="M11 11L25 33M21 11L7 33"/></svg>
+      </button>
+    </div>
+    <div class="actions">
+      <button class="pill primary" id="cut">Cut off the tail</button>
+      <button class="pill" id="own">Try your own image</button>
+    </div>
+    <button class="more" id="how">How it works <svg width="15" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1V14M2 8L8 14L14 8"/></svg></button>
+    <noscript>Enable JavaScript to scan images, or use the command line tool on GitHub.</noscript>
+  </main>
+  <dialog id="about" aria-labelledby="aboutTitle">
+    <button class="close" aria-label="Close">×</button>
+    <h2 id="aboutTitle">Even the tail talks</h2>
+    <p>rat.jpg repeats a three-character tag across the pixels. The scissors crop the JPEG, compress both pieces again and scan them right here. Try the <a href="rat.jpg" download>original</a>, <a href="body.jpg" download>body</a> or <a href="tail.jpg" download>tail</a>.</p>
+    <p>A separate rights notice tells an AI agent what you allow. In <a href="https://github.com/deeflect/rat.jpg#will-an-ai-agent-refuse">one test</a>, Claude cited it and declined an exact copy. Agents can ignore it and still imitate a style.</p>
+    <p>Scanning reads a tag. It can’t prove who owns the work or tell you who copied it. Resizing, repainting or replacing the tag can fool it.</p>
+    <p>Images stay on your device. For videos, SVGs and websites, use the <a href="https://github.com/deeflect/rat.jpg#quick-start">free command line tool</a>.</p>
+    <button class="primary pill" id="try">Try your own image</button>
+  </dialog>
+  <dialog id="studio" aria-labelledby="studioTitle">
+    <button class="close" aria-label="Close">×</button>
+    <h2 id="studioTitle">Make it snitch</h2>
+    <p>Choose a PNG or JPEG to scan it here. Your file stays on this device.</p>
+    <label class="drop" id="drop">
+      <input type="file" accept="image/png,image/jpeg" id="file">
+      <img id="thumb" hidden alt="">
+      <span id="filename">Drop an image or click to choose</span>
+    </label>
+    <p id="result" role="status">At least 192 × 192 pixels, up to 16 megapixels.</p>
+    <form id="form">
+      <label for="tag">Your three-character tag</label>
+      <div class="row">
+        <input id="tag" required value="Dee" maxlength="3" minlength="3" pattern="[a-zA-Z0-9]{3}" title="Three letters or digits" autocomplete="off" spellcheck="false">
+        <button id="mark" class="primary pill" disabled>Mark image</button>
+      </div>
+    </form>
+    <a id="save" class="pill primary" download="marked.png" hidden>Save marked PNG</a>
+  </dialog>
+  <dialog id="film" aria-label="rat.jpg launch film">
+    <button class="close" aria-label="Close">×</button>
+    <video controls playsinline preload="none" poster="og.jpg" aria-label="rat.jpg demonstration with sound effects" aria-describedby="transcript"></video>
+    <p id="transcript">A rat carries a no-copy notice. An AI declines to clone it. When a person takes the image, the body and tail both reveal Dee’s tag. Then the rat catches us borrowing the vibe of Allo’s launch film.</p>
+  </dialog>
+</body>
+</html>
