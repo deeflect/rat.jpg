@@ -87,6 +87,7 @@ h1 { font-size: min(12vw,12.5svh,112px); letter-spacing: -.081em; font-weight: 6
 .primary { background: var(--ink); color: var(--paper); border-color: var(--ink) }
 .more { margin-top: clamp(12px,calc(10svh - 48px),42px); font-size: 15px; gap: 4px }
 @media (hover:hover) {
+  .word:hover { transform: rotate(-4deg) }
   .pill:enabled:hover, a.pill:hover { background: var(--pink); color: var(--ink); border-color: var(--pink) }
   nav > :hover, .more:hover { text-decoration: underline; text-underline-offset: 5px }
   #stage:not(.cutting) #snip:hover svg { transform: translateY(35%) }
@@ -129,3 +130,4 @@ dialog .pill { font-size: 16px; padding: 15px 20px }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important }
 }
+#fallback { padding: 0 18px }

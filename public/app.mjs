@@ -71,9 +71,9 @@ $('own').onclick = $('try').onclick = () => {
   $('studio').showModal();
 };
 const video = document.querySelector('video');
+video.querySelector('source:last-of-type').onerror = () => { $('fallback').hidden = false };
 $('watch').onclick = () => {
   $('film').showModal();
-  if (!video.src) video.src = 'https://rat.deeflect.com/film.mp4';
   video.play().catch(() => {}); // Native controls remain available if autoplay is blocked.
 };
 $('film').onclose = () => { video.pause(); video.currentTime = 0 };
