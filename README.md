@@ -66,4 +66,4 @@ Use at least 192 × 192 pixels and scan your final export. More repetitions help
 
 Ink `#13110F` · Paper `#FFF7E8` · Tail `#FF629D` · [Inter](public/Inter-LICENSE.txt)
 
-Made by [Deeflect](https://deeflect.com). The code and original artwork in this repository are [MIT licensed](LICENSE), including permission to reuse the marked demo images. Inter carries its own license. The separately distributed launch film features Kenney interface sounds (CC0) and HyperFrames effects sourced from Pixabay. The film and its sound effects are outside the repository’s MIT license.
+Made by [Deeflect](https://deeflect.com). The code and original artwork in this repository are [MIT licensed](LICENSE), including permission to reuse the marked demo images. Inter carries its own license. The separately distributed launch film features an edit of [House 02 by Lily J](https://mixkit.co/free-stock-music/deep-house/) and mouse and keyboard sounds from Pixabay via HyperFrames. The film, music and sound effects are outside the repository’s MIT license.
